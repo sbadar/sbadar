@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @sbadar
-- 👀 I’m interested in React/Java Spring
-- 🌱 I’m currently learning Java
-- 💞️ I’m looking to collaborate on React
+- 👀 I’m interested in C#/NextJS/React/Java Spring/AI/ML
+- 🌱 AI/ML is going to be my passion...
+- 💞️ I’m looking to collaborate on React, C#, AI, ML
 - 📫 How to reach me ...
 
 <!---
